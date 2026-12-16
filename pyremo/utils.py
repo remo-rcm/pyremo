@@ -18,5 +18,5 @@ def encode(ds, coord_fill_value=None):
 def read_yaml(filename):
     import yaml
 
-    with open(filename, "r") as f:
+    with open(filename) as f:
         return yaml.safe_load(f)

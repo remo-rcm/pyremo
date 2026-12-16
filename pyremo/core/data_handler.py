@@ -110,7 +110,7 @@ class DataHandler:
         if not destdir:
             destdir = os.getcwd()
         if codes:
-            code_filters = ["_c%03d_" % int(code) for code in codes]
+            code_filters = [f"_c{int(code):03d}_" for code in codes]
 
         job_dir = self.job_dir if not (job_dir and self.job_dir) else destdir
         log_dir = self.log_dir if not (log_dir and self.log_dir) else destdir

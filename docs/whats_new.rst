@@ -8,6 +8,14 @@ What's New
 
     import pyremo
 
+UNRELEASED
+----------
+
+Internal Changes
+~~~~~~~~~~~~~~~~
+
+- Added notebook on CMIP7 GHG table processing (:pull:`307`).
+
 v0.9.1 (11 June 2026)
 ---------------------
 

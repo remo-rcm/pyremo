@@ -11,6 +11,7 @@
    notebooks/remo-dataset
    notebooks/production-analysis
    notebooks/ghg-forcing
+   notebooks/ghg-forcing-cmip7
    notebooks/preprocessing-cf
    notebooks/preprocessing-double-nest
    notebooks/preprocessing

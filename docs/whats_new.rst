@@ -14,6 +14,7 @@ UNRELEASED
 Internal Changes
 ~~~~~~~~~~~~~~~~
 
+- Use micromamba instead of conda in CI version info step (:pull:`309`).
 - Added notebook on CMIP7 GHG table processing (:pull:`307`).
 
 v0.9.1 (11 June 2026)
